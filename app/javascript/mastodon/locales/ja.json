@@ -944,7 +944,7 @@
   "status.edited": "最終更新日 {date}",
   "status.edited_x_times": "{count}回編集",
   "status.embed": "埋め込みコードを取得",
-  "status.favourite": "お気に入り",
+  "status.favourite": "ふぁぼ",
   "status.filter": "この投稿をフィルターする",
   "status.history.created": "{name}さんが{date}に作成",
   "status.history.edited": "{name}さんが{date}に編集",
